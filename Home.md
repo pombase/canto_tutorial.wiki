@@ -4,6 +4,8 @@ Full documentation on the theme and static site generator used (Material for MkD
 
 ## Adding pages, and menu items
 
+> **NOTE:** the markdown interpreter is a bit weird, specially with indentation, so sometimes things won't render as expected. Look at the existing examples, and always run the site locally to see how changes look.
+
 * Create a markdown file inside the model `docs`.
 * In the file `mkdocs.yml`, in the section `nav`, add an element to the list, the left side is what will appear in the menu, the right side is the markdown file it should link to.
 * To create a nested menu, see the example `How to annotate`.
@@ -19,7 +21,17 @@ hide:
 
 The message banners like the one below:
 
+<img width="605" alt="Screenshot 2023-09-29 at 09 33 45" src="https://github.com/pombase/canto_tutorial/assets/22526102/0cfe0aba-65a8-4153-bbd7-06e6526a0a26">
 
+Are generated with the following code:
+
+```markdown
+<!-- Use ! if they are not foldable-->
+!!! info "To make phenotype annotations, you need to add genotypes first: see [how to add genotypes](./genes_alleles_genotypes.md)"
+<!-- Use ? if they are foldable-->
+??? info "Banner title"
+    foldable content
+```
 
 ## Adding images and youtube videos
 
