@@ -28,6 +28,8 @@ Are generated with the following code:
 ```markdown
 <!-- Use ! if they are not foldable-->
 !!! info "To make phenotype annotations, you need to add genotypes first: see [how to add genotypes](./genes_alleles_genotypes.md)"
+
+
 <!-- Use ? if they are foldable-->
 ??? info "Banner title"
     foldable content
